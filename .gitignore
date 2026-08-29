@@ -1,0 +1,18 @@
+# macOS junk
+.DS_Store
+._*
+.AppleDouble
+
+# Python / scripts
+.pylibs/
+__pycache__/
+scripts/
+
+# Unused extracted product image folders (not referenced by site)
+assets/images/products/_extracted/
+assets/images/products/_extracted2/
+
+# Generated temp
+assets/images/_gen/
+data/_cellimages/
+WhatsApp开发客户话术模板.md

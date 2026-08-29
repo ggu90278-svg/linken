@@ -1,0 +1,4232 @@
+{
+ "meta": {
+  "brandName": "Linken Machinery",
+  "primaryKeyword": "Electric Angle Grinder Supplier",
+  "defaultLanguage": "en",
+  "seo": {
+   "title": "Linken Machinery | Electric Angle Grinder Supplier | OEM/ODM Power Tools",
+   "description": "Linken Machinery, based in Lvsi Town, Nantong, Jiangsu, supplies electric angle grinders and related power tools for global B2B buyers. OEM/ODM available."
+  }
+ },
+ "company": {
+  "name": "Linken Machinery",
+  "address": "Lvsi Town, Nantong, Jiangsu, China",
+  "phone": "13523697447",
+  "email": "ggu90278@gmail.com",
+  "whatsappPhone": "+8613523697447",
+  "mapEmbedUrl": "https://www.google.com/maps?q=Industrial%20Zone%2C%20City%2C%20Country&output=embed",
+  "social": {
+   "whatsapp": "https://wa.me/8613523697447",
+   "instagram": "https://www.instagram.com/",
+   "facebook": "https://www.facebook.com/"
+  }
+ },
+ "siteContent": {
+  "splitHero": {
+   "title": "PROFESSIONAL POWER TOOLS",
+   "subtitle": "POWERING EVERY PROJECT",
+   "tagline": "Reliable Tools. Real Performance.",
+   "stats": [
+    {
+     "icon": "products",
+     "value": "80+",
+     "label": "Products"
+    },
+    {
+     "icon": "years",
+     "value": "18+",
+     "label": "Years Experience"
+    },
+    {
+     "icon": "countries",
+     "value": "50",
+     "label": "Countries Served"
+    },
+    {
+     "icon": "team",
+     "value": "100+",
+     "label": "Professional Team"
+    }
+   ],
+   "panels": [
+    {
+     "image": "./assets/images/cat-accessories.png",
+     "alt": "Accessories"
+    },
+    {
+     "image": "./assets/images/cat-wood.png",
+     "alt": "Woodworking tools"
+    },
+    {
+     "image": "./assets/images/cat-drill.png",
+     "alt": "Drilling tools"
+    },
+    {
+     "image": "./assets/images/cat-grinder.png",
+     "alt": "Grinding tools"
+    },
+    {
+     "image": "./assets/images/cat-heavy.png",
+     "alt": "Industrial tools"
+    }
+   ]
+  },
+  "homeBanner": {
+   "image": "./assets/images/BANNER1.png",
+   "link": "products.html",
+   "alt": "Professional Power Tools - Powering Every Project",
+   "images": [
+    "./assets/images/BANNER1.png",
+    "./assets/images/banneer2.png",
+    "./assets/images/banner3.png"
+   ],
+   "interval": 2000
+  },
+  "hero": {
+   "slides": [
+    {
+     "image": "./assets/images/banner-home-hero.png",
+     "kicker": {
+      "en": "Flat Exclusive Offers Limited Time"
+     },
+     "title": {
+      "en": "Powerful Tools & Accessories Collection"
+     },
+     "subtitle": {
+      "en": "OEM/ODM supply for global B2B buyers."
+     },
+     "cta": {
+      "en": "Shop Now"
+     },
+     "ctaLink": "products.html"
+    },
+    {
+     "image": "./assets/images/banner-promo-strip-02.png",
+     "kicker": {
+      "en": "Limited Time Deal"
+     },
+     "title": {
+      "en": "Cordless Drill Collection"
+     },
+     "subtitle": {
+      "en": "Reliable cordless drilling for distributors and OEM brands."
+     },
+     "cta": {
+      "en": "Shop Now"
+     },
+     "ctaLink": "products.html?cat=drilling-fastening"
+    },
+    {
+     "image": "./assets/images/banner-promo-strip-03.png",
+     "kicker": {
+      "en": "OEM / ODM Ready"
+     },
+     "title": {
+      "en": "Cutting Tools For Every Job"
+     },
+     "subtitle": {
+      "en": "Professional cutting tools for global B2B buyers."
+     },
+     "cta": {
+      "en": "Shop Now"
+     },
+     "ctaLink": "products.html?cat=grinding-cutting"
+    }
+   ]
+  },
+  "advantagesShowcase": {
+   "title": "Why Choose Us",
+   "subtitle": "Creating High-Quality Products",
+   "images": {
+    "main": "./assets/images/advantages-main.png",
+    "top": "./assets/images/CF.png",
+    "bottom": "./assets/images/advantages-bottom.png",
+    "fourth": "./assets/images/advantages-top.png"
+   }
+  },
+  "advantages": [
+   {
+    "icon": "team",
+    "title": {
+     "en": "Professional Team · 10+ Years R&D & Manufacturing",
+     "ar": "فريق محترف · أكثر من 10 سنوات"
+    },
+    "desc": {
+     "en": "Over 10 years of tool R&D and sample manufacturing experience, with senior design and engineering teams supporting deep OEM/ODM customization and fast prototyping.",
+     "ar": "أكثر من 10 سنوات من خبرة تطوير الأدوات وصناعة العينات، مع فريق تصميم وهندسة متمرس."
+    }
+   },
+   {
+    "icon": "delivery",
+    "title": {
+     "en": "On-Time Delivery · Fulfillment Guarantee",
+     "ar": "تسليم في الوقت · ضمان التنفيذ"
+    },
+    "desc": {
+     "en": "Since 2015, mature supply chain and efficient production lines ensure strict cycle control and on-time delivery for your projects.",
+     "ar": "منذ 2015، سلسلة توريد ناضجة وخط إنتاج فعال، والالتزام بمواعيد التسليم."
+    }
+   },
+   {
+    "icon": "quality",
+    "title": {
+     "en": "Quality Assurance · Strict QC",
+     "ar": "ضمان الجودة · فحص صارم"
+    },
+    "desc": {
+     "en": "Strict compliance with international quality standards (CE/FCC/RoHS), premium materials and advanced processes for durable, export-ready products.",
+     "ar": "معايير جودة دولية (CE/FCC/RoHS)، مواد ممتازة وعمليات متقدمة."
+    }
+   },
+   {
+    "icon": "service",
+    "title": {
+     "en": "Worry-Free After-Sales · 24h Response",
+     "ar": "خدمة ما بعد البيع · استجابة 24 ساعة"
+    },
+    "desc": {
+     "en": "24-hour online support and technical assistance from project kickoff through after-sales service.",
+     "ar": "دعم فني وخدمة عملاء على مدار 24 ساعة طوال عملية الشراء."
+    }
+   }
+  ],
+  "productCategories": [
+   {
+    "id": "drilling-fastening",
+    "name": {
+     "en": "Drilling & Fastening"
+    },
+    "image": "./assets/images/cat-drill.png?v=3"
+   },
+   {
+    "id": "grinding-cutting",
+    "name": {
+     "en": "Cutting & Grinding"
+    },
+    "image": "./assets/images/cat-grinder.png?v=3"
+   },
+   {
+    "id": "garden-landscaping",
+    "name": {
+     "en": "Outdoor & Garden"
+    },
+    "image": "./assets/images/cat-garden.png?v=4"
+   },
+   {
+    "id": "industrial-assembly",
+    "name": {
+     "en": "Industrial Assembly"
+    },
+    "image": "./assets/images/cat-heavy.png?v=2"
+   },
+   {
+    "id": "heating-spraying",
+    "name": {
+     "en": "Heating & Spraying"
+    },
+    "image": "./assets/images/cat-clean.png?v=2"
+   },
+   {
+    "id": "measuring-tools",
+    "name": {
+     "en": "Measuring Tools"
+    },
+    "image": "./assets/images/cat-measure.png?v=2"
+   },
+   {
+    "id": "accessories",
+    "name": {
+     "en": "Accessories"
+    },
+    "image": "./assets/images/cat-accessories.png?v=2"
+   }
+  ],
+  "whyChooseUs": [
+   {
+    "title": {
+     "en": "On-time Delivery for B2B Orders",
+     "ar": "تسليم في الوقت للطلبات التجارية"
+    },
+    "desc": {
+     "en": "Clear production planning and shipment tracking from factory to warehouse.",
+     "ar": "تخطيط تصنيع واضح وتتبع شحن من المصنع إلى المستودع."
+    }
+   },
+   {
+    "title": {
+     "en": "Strict QC & Stable Performance",
+     "ar": "جودة مراقبة صارمة وأداء ثابت"
+    },
+    "desc": {
+     "en": "Incoming inspection, in-process checks, and final sampling before shipment.",
+     "ar": "فحص الوارد، مراقبة أثناء الإنتاج، وعينات نهائية قبل الشحن."
+    }
+   },
+   {
+    "title": {
+     "en": "Customization Without Compromise",
+     "ar": "تخصيص بدون تنازل"
+    },
+    "desc": {
+     "en": "Support for OEM/ODM specifications with controlled cost and quality.",
+     "ar": "دعم مواصفات OEM/ODM مع التحكم بالتكلفة والجودة."
+    }
+   }
+  ],
+  "customizationProcess": {
+   "title": "Customization Process",
+   "subtitle": "Whatever you need, we can provide the right product solution.",
+   "steps": [
+    {
+     "num": "01",
+     "icon": "idea",
+     "title": "SHARE YOUR IDEA",
+     "desc": "Tell us your needs, application and target market.",
+     "image": "./assets/images/process-01.png"
+    },
+    {
+     "num": "02",
+     "icon": "specs",
+     "title": "PROVIDE DRAWINGS OR SPECS",
+     "desc": "Send us pictures, drawings or detailed specifications.",
+     "image": "./assets/images/process-02.png"
+    },
+    {
+     "num": "03",
+     "icon": "quote",
+     "title": "GET QUOTATION",
+     "desc": "Receive sample and tooling cost, lead time and solution.",
+     "image": "./assets/images/process-03.png"
+    },
+    {
+     "num": "04",
+     "icon": "design3d",
+     "title": "3D DESIGN",
+     "desc": "We create 3D models for your confirmation and feedback.",
+     "image": "./assets/images/process-04.png"
+    },
+    {
+     "num": "05",
+     "icon": "tooling",
+     "title": "TOOLING DEVELOPMENT",
+     "desc": "High-precision mold making to ensure quality and durability.",
+     "image": "./assets/images/process-05.png"
+    },
+    {
+     "num": "06",
+     "icon": "sample",
+     "title": "SAMPLE PRODUCTION",
+     "desc": "Make prototypes and assemble samples for testing.",
+     "image": "./assets/images/process-06.png"
+    },
+    {
+     "num": "07",
+     "icon": "testing",
+     "title": "SAMPLE TESTING & APPROVAL",
+     "desc": "Test performance and confirm all details before mass production.",
+     "image": "./assets/images/process-07.png"
+    },
+    {
+     "num": "08",
+     "icon": "delivery",
+     "title": "MASS PRODUCTION & DELIVERY",
+     "desc": "Stable production, strict QC and on-time delivery worldwide.",
+     "image": "./assets/images/process-08.png"
+    }
+   ]
+  },
+  "promoStrip": {
+   "slides": [
+    {
+     "image": "./assets/images/banner-promo-strip.png",
+     "kicker": "Special Offer For",
+     "title": "Make Your Perfect Style",
+     "cta": "Shop Now",
+     "ctaLink": "products.html"
+    },
+    {
+     "image": "./assets/images/banner-promo-strip-02.png",
+     "kicker": "Limited Time Deal",
+     "title": "Cordless Drill Collection",
+     "cta": "Shop Now",
+     "ctaLink": "products.html?cat=drilling-fastening"
+    },
+    {
+     "image": "./assets/images/banner-promo-strip-03.png",
+     "kicker": "OEM / ODM Ready",
+     "title": "Cutting Tools For Every Job",
+     "cta": "Shop Now",
+     "ctaLink": "products.html?cat=grinding-cutting"
+    }
+   ]
+  },
+  "whyChooseShowcase": {
+   "title": "Walk into Us",
+   "subtitle": "No Matter What You Want. We Can Offer the Right Products",
+   "videoPoster": "./assets/images/banner-about.png",
+   "videoUrl": "",
+   "highlights": [
+    {
+     "icon": "factory",
+     "text": "2200m² factory size"
+    },
+    {
+     "icon": "sample",
+     "text": "300m² Sample Room"
+    },
+    {
+     "icon": "models",
+     "text": "8000+ models in stock"
+    },
+    {
+     "icon": "moq",
+     "text": "100 Pcs MOQ for each model"
+    },
+    {
+     "icon": "staff",
+     "text": "60+ Total Staff & 10+ QC team"
+    },
+    {
+     "icon": "rd",
+     "text": "10+ R&D technicians with more than 5 years of experience"
+    }
+   ]
+  },
+  "testimonials": [
+   {
+    "name": "Mark Jensen",
+    "role": {
+     "en": "Distributor, Germany"
+    },
+    "avatar": "./assets/images/avatar-01.png",
+    "quote": {
+     "en": "Smooth communication and stable quality. Our reorders are increasing month by month."
+    }
+   },
+   {
+    "name": "Omar Al-Hassan",
+    "role": {
+     "en": "Wholesaler, UAE"
+    },
+    "avatar": "./assets/images/avatar-02.png",
+    "quote": {
+     "en": "Fast quotation, clear specs, and reliable delivery to the Middle East. Easy to work with."
+    }
+   },
+   {
+    "name": "Elena Rossi",
+    "role": {
+     "en": "OEM Brand Partner"
+    },
+    "avatar": "./assets/images/avatar-03.png",
+    "quote": {
+     "en": "They can meet our logo and packaging requirements and provide test reports quickly."
+    }
+   },
+   {
+    "name": "Ahmed Nasser",
+    "role": {
+     "en": "Contractor Buyer, KSA"
+    },
+    "avatar": "./assets/images/avatar-04.png",
+    "quote": {
+     "en": "Tools perform well on site. MOQ and lead time are clear, which helps us plan bulk orders."
+    }
+   }
+  ],
+  "customerSuggestions": {
+   "title": {
+    "en": "Our Recommendations"
+   },
+   "subtitle": {
+    "en": "Popular selections our B2B clients order most often—pick a path that fits your business."
+   },
+   "items": [
+    {
+     "badge": {
+      "en": "Top Choice"
+     },
+     "title": {
+      "en": "Starter Core Tool Pack"
+     },
+     "desc": {
+      "en": "Ideal for new distributors building their first catalog with proven best-sellers."
+     },
+     "highlights": [
+      "Cordless drills & impact drivers",
+      "Angle grinders & circular saws",
+      "MOQ-friendly mixed container"
+     ],
+     "image": "./assets/images/cat-drill.png",
+     "link": "products.html?cat=drilling-fastening"
+    },
+    {
+     "badge": {
+      "en": "OEM / ODM"
+     },
+     "title": {
+      "en": "Bare Tool & Branding Line"
+     },
+     "desc": {
+      "en": "Custom logo, color box, manual, and packaging for retail and private-label brands."
+     },
+     "highlights": [
+      "Logo & color customization",
+      "Retail or bare-tool packaging",
+      "Test reports on request"
+     ],
+     "image": "./assets/images/cat-accessories.png",
+     "link": "contact.html"
+    },
+    {
+     "badge": {
+      "en": "Best Sellers"
+     },
+     "title": {
+      "en": "Cordless Drill Series"
+     },
+     "desc": {
+      "en": "DW & MT cordless drill lines—stable quality and strong repeat orders from retail channels."
+     },
+     "highlights": [
+      "Multiple voltage options",
+      "Grey & standard colorways",
+      "Fast replenishment cycles"
+     ],
+     "image": "./assets/images/cat-grinder.png",
+     "link": "products.html?cat=drilling-fastening"
+    },
+    {
+     "badge": {
+      "en": "Bulk Orders"
+     },
+     "title": {
+      "en": "Contractor Jobsite Bundle"
+     },
+     "desc": {
+      "en": "Heavy-duty tools for construction wholesalers and contractor buyers in bulk."
+     },
+     "highlights": [
+      "Rotary hammers & heavy drills",
+      "Cutting & grinding tools",
+      "Clear specs & lead times"
+     ],
+     "image": "./assets/images/cat-heavy.png",
+     "link": "products.html?cat=heavy-industrial"
+    }
+   ]
+  },
+  "factory": {
+   "stats": [
+    {
+     "value": "10+",
+     "label": {
+      "en": "Years",
+      "ar": "سنوات"
+     }
+    },
+    {
+     "value": "50+",
+     "label": {
+      "en": "Models Supported",
+      "ar": "نماذج مدعومة"
+     }
+    },
+    {
+     "value": "98%",
+     "label": {
+      "en": "On-time Rate",
+      "ar": "نسبة التسليم"
+     }
+    }
+   ],
+   "timeline": [
+    {
+     "year": "2016",
+     "title": {
+      "en": "Factory Established",
+      "ar": "تأسيس المصنع"
+     },
+     "desc": {
+      "en": "Started tool manufacturing with QC-first mindset.",
+      "ar": "بدأ تصنيع الأدوات مع نهج جودة أولاً."
+     }
+    },
+    {
+     "year": "2020",
+     "title": {
+      "en": "OEM/ODM Expansion",
+      "ar": "توسعة OEM/ODM"
+     },
+     "desc": {
+      "en": "Built packaging & branding support for international customers.",
+      "ar": "بناء دعم التغليف والعلامة للزبائن الدوليين."
+     }
+    },
+    {
+     "year": "2024",
+     "title": {
+      "en": "Quality Upgrades",
+      "ar": "تطوير الجودة"
+     },
+     "desc": {
+      "en": "Enhanced inspection workflows and test documentation.",
+      "ar": "تحسين إجراءات الفحص وتوثيق الاختبارات."
+     }
+    },
+    {
+     "year": "Now",
+     "title": {
+      "en": "Global B2B Service",
+      "ar": "خدمة تجارية عالمية"
+     },
+     "desc": {
+      "en": "Respond within 12 hours with reliable quotes.",
+      "ar": "رد خلال 12 ساعة مع عروض أسعار موثوقة."
+     }
+    }
+   ],
+   "qualityControl": [
+    {
+     "step": {
+      "en": "Incoming Materials Inspection",
+      "ar": "فحص المواد الواردة"
+     },
+     "desc": {
+      "en": "Check key components before production to reduce risks.",
+      "ar": "فحص المكونات الأساسية قبل الإنتاج لتقليل المخاطر."
+     }
+    },
+    {
+     "step": {
+      "en": "In-process Testing",
+      "ar": "اختبار أثناء الإنتاج"
+     },
+     "desc": {
+      "en": "Verify key performance and consistency during manufacturing.",
+      "ar": "التحقق من الأداء والعوامل الرئيسية أثناء التصنيع."
+     }
+    },
+    {
+     "step": {
+      "en": "Final Sampling QC",
+      "ar": "فحص العينة النهائية"
+     },
+     "desc": {
+      "en": "Random sampling for appearance, function, and packaging.",
+      "ar": "عينات عشوائية للمظهر والوظيفة والتغليف."
+     }
+    },
+    {
+     "step": {
+      "en": "Shipment & Documentation",
+      "ar": "الشحن والتوثيق"
+     },
+     "desc": {
+      "en": "Provide test reports and shipping documents for compliance.",
+      "ar": "توفير تقارير الاختبار ومستندات الشحن للامتثال."
+     }
+    }
+   ],
+   "certifications": [
+    {
+     "name": {
+      "en": "CE",
+      "ar": "CE"
+     },
+     "image": ""
+    },
+    {
+     "name": {
+      "en": "UKCA",
+      "ar": "UKCA"
+     },
+     "image": ""
+    },
+    {
+     "name": {
+      "en": "RoHS",
+      "ar": "RoHS"
+     },
+     "image": ""
+    }
+   ],
+   "factoryGallery": [
+    {
+     "image": "./assets/images/factory-production.jpg",
+     "caption": {
+      "en": "Production line",
+      "ar": "خط الإنتاج"
+     }
+    },
+    {
+     "image": "./assets/images/factory-testing.jpg",
+     "caption": {
+      "en": "Testing area",
+      "ar": "منطقة الاختبار"
+     }
+    },
+    {
+     "image": "./assets/images/factory-packaging.jpg",
+     "caption": {
+      "en": "Packaging & QC",
+      "ar": "التغليف والجودة"
+     }
+    },
+    {
+     "image": "./assets/images/factory-04.jpg",
+     "caption": {
+      "en": "Precision testing",
+      "ar": "اختبار دقيق"
+     }
+    },
+    {
+     "image": "./assets/images/factory-05.jpg",
+     "caption": {
+      "en": "Drill production",
+      "ar": "إنتاج المثاقب"
+     }
+    },
+    {
+     "image": "./assets/images/factory-06.jpg",
+     "caption": {
+      "en": "Laser level batch",
+      "ar": "دفعة مستوى الليزر"
+     }
+    },
+    {
+     "image": "./assets/images/factory-07.jpg",
+     "caption": {
+      "en": "Finished goods",
+      "ar": "البضائع الجاهزة"
+     }
+    },
+    {
+     "image": "./assets/images/factory-08.jpg",
+     "caption": {
+      "en": "Assembly ready",
+      "ar": "جاهز للتجميع"
+     }
+    },
+    {
+     "image": "./assets/images/factory-09.jpg",
+     "caption": {
+      "en": "Inventory lineup",
+      "ar": "خط المخزون"
+     }
+    }
+   ],
+   "capabilities": [
+    {
+     "title": {
+      "en": "OEM Service",
+      "ar": "خدمة OEM"
+     },
+     "desc": {
+      "en": "Brand customization, part numbers, and packaging design.",
+      "ar": "تخصيص العلامة وأرقام القطع وتصميم التغليف."
+     },
+     "image": "./assets/images/capability-oem.jpg"
+    },
+    {
+     "title": {
+      "en": "ODM Service",
+      "ar": "خدمة ODM"
+     },
+     "desc": {
+      "en": "Support new designs and engineering for your product concept.",
+      "ar": "دعم التصاميم الجديدة والهندسة لفكرتك."
+     },
+     "image": "./assets/images/capability-odm.jpg"
+    },
+    {
+     "title": {
+      "en": "Voltage/Plug Options",
+      "ar": "خيارات الفولت/القابس"
+     },
+     "desc": {
+      "en": "Supports EU, US, UK, and AU standards, and can also be customized to your market needs.",
+      "ar": "ندعم معايير أوروبا وأمريكا وبريطانيا وأستراليا، ويمكن أيضاً التخصيص حسب احتياجات سوقك."
+     },
+     "image": "./assets/images/capability-voltage.jpg"
+    }
+   ]
+  },
+  "products": [
+   {
+    "id": "df-001",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "D&F-001 Cordless Drill"
+    },
+    "image": "./assets/images/products/dz-001.png",
+    "specs": {
+     "en": [
+      "Chuck diameter:1-10MM",
+      "No-load speed:40/1600r/min",
+      "Torque settings:18+1 / 25+3",
+      "Voltage:12V",
+      "Power:110W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "BS series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-001"
+    },
+    "code": "D&F-001"
+   },
+   {
+    "id": "df-002",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "D&F-002 Cordless Drill"
+    },
+    "image": "./assets/images/products/dz-002.png",
+    "specs": {
+     "en": [
+      "Chuck diameter:1-10MM plastic chuck",
+      "Speed:650/1850r/min",
+      "Torque:25+1/25+3",
+      "Voltage:21V",
+      "Power:180W",
+      "Gear:dual-speed"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "BS series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-002"
+    },
+    "code": "D&F-002"
+   },
+   {
+    "id": "df-003",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "D&F-003 Cordless Drill"
+    },
+    "image": "./assets/images/products/fbj-14.png",
+    "specs": {
+     "en": [
+      "Chuck diameter:13 mm",
+      "No-load speed:0-450/0-1900r/min",
+      "Max torque:120N.m",
+      "Torque settings:23+1",
+      "Battery voltage:20V",
+      "Motor power:400W"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "GK9 series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-003"
+    },
+    "code": "D&F-003"
+   },
+   {
+    "id": "df-004",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "D&F-004 Cordless Drill"
+    },
+    "image": "./assets/images/products/fbj-15.png",
+    "specs": {
+     "en": [
+      "Chuck diameter:13 mm",
+      "No-load speed:0-450/0-1900r/min",
+      "Max torque:120N.m",
+      "Torque settings:23+1",
+      "Battery voltage:20V",
+      "Motor power:400W"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "GK9 series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-004"
+    },
+    "code": "D&F-004"
+   },
+   {
+    "id": "df-005",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "D&F-005 Cordless Drill"
+    },
+    "image": "./assets/images/products/fbj-16.png",
+    "specs": {
+     "en": [
+      "Chuck diameter:13 mm",
+      "No-load speed:0-450/0-1900r/min",
+      "Max torque:120N.m",
+      "Torque settings:23+1",
+      "Battery voltage:20V",
+      "Motor power:400W"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "GK9 series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-005"
+    },
+    "code": "D&F-005"
+   },
+   {
+    "id": "df-006",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "D&F-006 Cordless Drill"
+    },
+    "image": "./assets/images/products/fbj-17.png",
+    "specs": {
+     "en": [
+      "Chuck diameter:13 mm",
+      "No-load speed:0-650/0-2000r/min",
+      "Max torque:90N.m",
+      "Torque settings:23+1",
+      "Battery voltage:20V",
+      "Motor power:380W"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "GK9 series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-006"
+    },
+    "code": "D&F-006"
+   },
+   {
+    "id": "df-007",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "D&F-007 Cordless Drill"
+    },
+    "image": "./assets/images/products/fbj-18.png",
+    "specs": {
+     "en": [
+      "Chuck diameter:13 mm",
+      "No-load speed:0-450/0-1900r/min",
+      "Max torque:46N.m",
+      "Torque settings:20+1",
+      "Battery voltage:20V",
+      "Motor power:380W"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "GK9 series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-007"
+    },
+    "code": "D&F-007"
+   },
+   {
+    "id": "df-008",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "D&F-008 Cordless Drill"
+    },
+    "image": "./assets/images/products/fbj-19.png",
+    "specs": {
+     "en": [
+      "Chuck diameter:13 mm",
+      "No-load speed:0-450/0-1900r/min",
+      "Max torque:46N.m",
+      "Torque settings:20+1",
+      "Battery voltage:20V",
+      "Motor power:380W"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "GK9 series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-008"
+    },
+    "code": "D&F-008"
+   },
+   {
+    "id": "df-009",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "D&F-009 Cordless Drill"
+    },
+    "image": "./assets/images/products/fbj-20.png",
+    "specs": {
+     "en": [
+      "Chuck diameter:13 mm",
+      "No-load speed:0-450/0-1900r/min",
+      "Max torque:46N.m",
+      "Torque settings:20+1",
+      "Battery voltage:20V",
+      "Motor power:380W"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "GK9 series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-009"
+    },
+    "code": "D&F-009"
+   },
+   {
+    "id": "df-010",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "D&F-010 Cordless Drill"
+    },
+    "image": "./assets/images/products/fbj-21.png",
+    "specs": {
+     "en": [
+      "Chuck diameter:10mm",
+      "No-load speed:0-450/0-1800r/min",
+      "Max torque:60N.m"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "GK9 series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-010"
+    },
+    "code": "D&F-010"
+   },
+   {
+    "id": "df-011",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "D&F-011 Cordless Screwdriver"
+    },
+    "image": "./assets/images/products/qzj-001.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Max torque:205N.m",
+      "Motor power:750W",
+      "No-load speed:3400r/min",
+      "Rotation:forward/reverse adjustable"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "JMJ series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-011"
+    },
+    "code": "D&F-011"
+   },
+   {
+    "id": "df-012",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "D&F-012 Cordless Screwdriver"
+    },
+    "image": "./assets/images/products/qzj-002.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Max torque:205N.m",
+      "Motor power:750W",
+      "No-load speed:3400r/min",
+      "Rotation:forward/reverse adjustable"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "JMJ series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-012"
+    },
+    "code": "D&F-012"
+   },
+   {
+    "id": "df-013",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "D&F-013 Cordless Screwdriver"
+    },
+    "image": "./assets/images/products/qzj-003.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "No-load speed:3250r/min",
+      "Max torque:205N.m",
+      "Motor power:750W",
+      "Rotation:forward/reverse adjustable"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "JMJ series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-013"
+    },
+    "code": "D&F-013"
+   },
+   {
+    "id": "df-014",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "D&F-014 Cordless Screwdriver"
+    },
+    "image": "./assets/images/products/qzj-004.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Max fastening torque:320N.m",
+      "No-load speed:2800r/min",
+      "Motor power:780W",
+      "Rotation mode:bidirectional forward/reverse"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "JMJ series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-014"
+    },
+    "code": "D&F-014"
+   },
+   {
+    "id": "df-015",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "D&F-015 Cordless Screwdriver"
+    },
+    "image": "./assets/images/products/qzj-007.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Max fastening torque:320N.m",
+      "No-load speed:2800r/min",
+      "Motor power:780W",
+      "Rotation mode:bidirectional forward/reverse"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "JMJ series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-015"
+    },
+    "code": "D&F-015"
+   },
+   {
+    "id": "df-016",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "D&F-016 Cordless Screwdriver"
+    },
+    "image": "./assets/images/products/qzj-005.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:680W",
+      "Max torque:180N.m",
+      "No-load speed:3300r/min",
+      "Rotation:forward/reverse adjustable"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "JMJ series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-016"
+    },
+    "code": "D&F-016",
+    "cornerImage": "./assets/images/products/qzj-005-corner.png"
+   },
+   {
+    "id": "df-017",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "D&F-017 Cordless Screwdriver"
+    },
+    "image": "./assets/images/products/qzj-006.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:360W",
+      "No-load speed:3200r/min",
+      "Max torque:180N.m"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "JMJ series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-017"
+    },
+    "code": "D&F-017",
+    "cornerImage": "./assets/images/products/qzj-006-corner.png"
+   },
+   {
+    "id": "df-018",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "D&F-018 Cordless Screwdriver"
+    },
+    "image": "./assets/images/products/qzj-008.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:360W",
+      "No-load speed:3200r/min",
+      "Max torque:180N.m"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "JMJ series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-018"
+    },
+    "code": "D&F-018"
+   },
+   {
+    "id": "df-019",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "D&F-019 Cordless Rotary Hammer"
+    },
+    "specs": {
+     "en": [
+      "Battery voltage:21V",
+      "Motor power:380W",
+      "Output shaft: 1/2\" square drive",
+      "No-load speed:0-3200r/min",
+      "Max torque:180N.m",
+      "Impact rate:3800times/min"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "DC series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-019"
+    },
+    "code": "D&F-019",
+    "image": "./assets/images/products/dc-001.png"
+   },
+   {
+    "id": "df-020",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "D&F-020 Cordless Rotary Hammer"
+    },
+    "specs": {
+     "en": [
+      "No-load speed:0-1400r/min",
+      "Impact rate:0-4500times/min",
+      "Impact energy:1.7J",
+      "Battery voltage:20V",
+      "Motor power:420W"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "DC series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-020"
+    },
+    "code": "D&F-020",
+    "image": "./assets/images/products/dc-002.png"
+   },
+   {
+    "id": "df-021",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "D&F-021 Cordless Rotary Hammer"
+    },
+    "specs": {
+     "en": [
+      "No-load speed:0-1165r/min",
+      "Impact rate:0-4300times/min",
+      "Impact energy:3.0J",
+      "Battery voltage:20V",
+      "Motor power:500W"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "DC series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-021"
+    },
+    "code": "D&F-021",
+    "image": "./assets/images/products/dc-003.png"
+   },
+   {
+    "id": "df-022",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "D&F-022 Cordless Rotary Hammer"
+    },
+    "specs": {
+     "en": [
+      "No-load speed:0-1100r/min",
+      "Impact rate:0-4600times/min",
+      "Impact energy:2.1J",
+      "Battery voltage:20V",
+      "Motor power:460W"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "DC series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-022"
+    },
+    "code": "D&F-022",
+    "image": "./assets/images/products/dc-004.png"
+   },
+   {
+    "id": "df-023",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "D&F-023 Cordless Screwdriver"
+    },
+    "image": "./assets/images/products/ldj-008.png",
+    "specs": {
+     "en": [
+      "Max torque:5N.m",
+      "Speed:300r/min",
+      "Rotation: forward/reverse adjustable",
+      "Motor power:8W"
+     ]
+    },
+    "materials": {
+     "en": "Bare Tool"
+    },
+    "highlights": {
+     "en": "DC series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "D&F-023"
+    },
+    "code": "D&F-023"
+   },
+   {
+    "id": "cg-001",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-001 Cordless Angle Grinder"
+    },
+    "specs": {
+     "en": [
+      "Spindle thread:M10",
+      "Max grinding disc diameter:125mm",
+      "Grinding disc bore:16mm bore",
+      "Rated speed:10000r/min",
+      "Battery voltage:20V",
+      "Motor power:800W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "DW series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-001"
+    },
+    "code": "CG-001",
+    "image": "./assets/images/products/jmj-1.png"
+   },
+   {
+    "id": "cg-002",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-002 Cordless Angle Grinder"
+    },
+    "specs": {
+     "en": [
+      "Spindle thread:M10",
+      "Max grinding disc diameter:125mm",
+      "Grinding disc bore:16mm bore",
+      "Rated speed:10000r/min",
+      "Battery voltage:20V",
+      "Motor power:800W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "DW series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-002"
+    },
+    "code": "CG-002",
+    "image": "./assets/images/products/jmj-2.png"
+   },
+   {
+    "id": "cg-003",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-003 Cordless Angle Grinder"
+    },
+    "specs": {
+     "en": [
+      "Spindle thread:M10",
+      "Max grinding disc diameter:125mm",
+      "Grinding disc bore:16mm bore",
+      "Rated speed:10000r/min",
+      "Battery voltage:20V",
+      "Motor power:800W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "DW series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-003"
+    },
+    "code": "CG-003",
+    "image": "./assets/images/products/jmj-3.png"
+   },
+   {
+    "id": "cg-004",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-004 Cordless Angle Grinder"
+    },
+    "specs": {
+     "en": [
+      "Spindle thread:M10",
+      "Max grinding disc diameter:125mm",
+      "Grinding disc bore:16mm bore",
+      "Rated speed:10000r/min",
+      "Battery voltage:20V",
+      "Motor power:800W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "DW series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-004"
+    },
+    "code": "CG-004",
+    "image": "./assets/images/products/jmj-4.png"
+   },
+   {
+    "id": "cg-005",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-005 Cordless Angle Grinder"
+    },
+    "specs": {
+     "en": [
+      "Spindle thread:M10",
+      "Max grinding disc diameter:125mm",
+      "Grinding disc bore:16mm bore",
+      "Rated speed:10000r/min",
+      "Battery voltage:20V",
+      "Motor power:800W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "DW series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-005"
+    },
+    "code": "CG-005",
+    "image": "./assets/images/products/jmj-5.png"
+   },
+   {
+    "id": "cg-006",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-006 Cordless Angle Grinder"
+    },
+    "specs": {
+     "en": [
+      "Spindle thread:M10",
+      "Max grinding disc diameter:125mm",
+      "Grinding disc bore:16mm bore",
+      "Rated speed:10000r/min",
+      "Battery voltage:20V",
+      "Motor power:800W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "DW series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-006"
+    },
+    "code": "CG-006",
+    "image": "./assets/images/products/jmj-6.png"
+   },
+   {
+    "id": "cg-007",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-007 Cordless Angle Grinder"
+    },
+    "specs": {
+     "en": [
+      "Spindle thread:M10",
+      "Max grinding disc diameter:125mm",
+      "Grinding disc bore:16mm bore",
+      "Rated speed:10000r/min",
+      "Battery voltage:20V",
+      "Motor power:800W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "DW series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-007"
+    },
+    "code": "CG-007",
+    "image": "./assets/images/products/jmj-7.png"
+   },
+   {
+    "id": "cg-008",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-008 Cordless Angle Grinder"
+    },
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:750W",
+      "No-load speed:10000r/min",
+      "Spindle thread:M10",
+      "Max grinding disc diameter:125mm",
+      "Grinding disc bore:16mm bore"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "MT series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-008"
+    },
+    "code": "CG-008",
+    "image": "./assets/images/products/jmj-8.png"
+   },
+   {
+    "id": "cg-009",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-009 Cordless Angle Grinder"
+    },
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor type:brushed（18V）",
+      "Compatible disc:100mmuniversal disc",
+      "Motor power:600W",
+      "No-load speed:6000-9000r/min（multi-speed adjustable）"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "DW series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-009"
+    },
+    "code": "CG-009",
+    "image": "./assets/images/products/jmj-9.png"
+   },
+   {
+    "id": "cg-010",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-010 Cordless Angle Grinder"
+    },
+    "specs": {
+     "en": [
+      "Spindle thread:M10",
+      "Max grinding disc diameter:125mm",
+      "Grinding disc bore:16mm bore",
+      "Rated speed:10000r/min",
+      "Battery voltage:20V",
+      "Motor power:800W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "MT series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-010"
+    },
+    "code": "CG-010",
+    "image": "./assets/images/products/jmj-10.png"
+   },
+   {
+    "id": "cg-011",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-011 Cordless Angle Grinder"
+    },
+    "image": "./assets/images/products/jmj-11.png",
+    "specs": {
+     "en": [
+      "Battery voltage:21V",
+      "Motor power:700W",
+      "No-load speed:9000r/min",
+      "Compatible disc:100mm/125mm",
+      "Spindle thread:M10/M14"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-011"
+    },
+    "code": "CG-011"
+   },
+   {
+    "id": "cg-012",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-012 Cordless Circular Saw"
+    },
+    "image": "./assets/images/products/jmj-12.png",
+    "specs": {
+     "en": [
+      "Battery voltage:21V",
+      "Motor power:1500W",
+      "No-load speed:5500r/min",
+      "Blade size:7inch"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-012"
+    },
+    "code": "CG-012"
+   },
+   {
+    "id": "cg-013",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-013 Cordless Mini Circular Saw"
+    },
+    "image": "./assets/images/products/jmj-13.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "No-load speed:20000r/min",
+      "Spindle thread:M10",
+      "Motor power:700W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-013"
+    },
+    "code": "CG-013"
+   },
+   {
+    "id": "cg-014",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-014 Cordless Reciprocating Saw"
+    },
+    "image": "./assets/images/products/jmj-14.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:500W",
+      "No-load stroke rate: 0-2800 times/min",
+      "Stroke length:26mm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-014"
+    },
+    "code": "CG-014"
+   },
+   {
+    "id": "cg-015",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-015 Cordless Jigsaw"
+    },
+    "image": "./assets/images/products/jmj-15.png",
+    "specs": {
+     "en": [
+      "Cutting depth:65mm",
+      "Rated input power:750W",
+      "No-load speed:1000~1500r/min",
+      "Max stroke:15mm",
+      "Rated voltage:21V"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-015"
+    },
+    "code": "CG-015"
+   },
+   {
+    "id": "cg-016",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-016 Cordless Reciprocating Saw"
+    },
+    "image": "./assets/images/products/jmj-16.png",
+    "specs": {
+     "en": [
+      "Cutting capacity:115mm",
+      "No-load speed:1500~2000r/min",
+      "Stroke length:25mm",
+      "Cutting depth:",
+      "10mm (hard metals)",
+      "50mm (wood)",
+      "50mm ( pipe diameterpipe diameter",
+      "Rated voltage:21V"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-016"
+    },
+    "code": "CG-016"
+   },
+   {
+    "id": "cg-017",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-017 Cordless Planer"
+    },
+    "image": "./assets/images/products/jmj-17.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:550W",
+      "No-load speed:14000r/min",
+      "Planing width:82mm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-017"
+    },
+    "code": "CG-017"
+   },
+   {
+    "id": "cg-018",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-018 Cordless Router"
+    },
+    "image": "./assets/images/products/jmj-18.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:320W",
+      "No-load speed:5000-30000r/min"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-018"
+    },
+    "code": "CG-018"
+   },
+   {
+    "id": "cg-019",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-019 Cordless Trim Router"
+    },
+    "image": "./assets/images/products/jmj-19.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:800W",
+      "No-load speed:30000r/min",
+      "Depth adjustment range:0-28mm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-019"
+    },
+    "code": "CG-019"
+   },
+   {
+    "id": "cg-020",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-020 Cordless Random Orbital Sander"
+    },
+    "image": "./assets/images/products/jmj-20.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:420W",
+      "No-load speed:6000-12000r/min",
+      "Pad diameter:125mm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-020"
+    },
+    "code": "CG-020"
+   },
+   {
+    "id": "cg-021",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-021 Cordless Polisher"
+    },
+    "image": "./assets/images/products/jmj-21.png",
+    "specs": {
+     "en": [
+      "Pad diameter:150MM",
+      "No-load speed:2500-5000RPM",
+      "Current:5A",
+      "Levels 1-2 spread wax",
+      "Levels 3-4 apply wax evenly",
+      "Levels 5-6 polish and remove wax",
+      "Lithium battery: 12V",
+      "Motor: 550 brushed motor"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-021"
+    },
+    "code": "CG-021"
+   },
+   {
+    "id": "cg-022",
+    "categoryId": "grinding-cutting",
+    "name": {
+     "en": "CG-022 Cordless Polisher"
+    },
+    "image": "./assets/images/products/jmj-22.png",
+    "specs": {
+     "en": [
+      "Grinding disc diameter: 125mm",
+      "Spindle thread:M14",
+      "No-load speed:9500r/min",
+      "Rated voltage:21V"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "CG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "CG-022"
+    },
+    "code": "CG-022"
+   },
+   {
+    "id": "og-001",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-001 Cordless Weeder"
+    },
+    "image": "./assets/images/products/og-001.png",
+    "specs": {
+     "en": [
+      "Depth: 4cm",
+      "Width: 3cm",
+      "Body length:94cm",
+      "Body width: 27cm",
+      "Compatible withVoltage:2lV",
+      "Motor power:650W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-001"
+    },
+    "code": "OG-001"
+   },
+   {
+    "id": "og-002",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-002 Cordless Weeder"
+    },
+    "image": "./assets/images/products/og-002.png",
+    "specs": {
+     "en": [
+      "Depth: 4cm",
+      "Width: 3cm",
+      "Body length:94cm",
+      "Body width: 27cm",
+      "Compatible withVoltage:2lV",
+      "Motor power:650W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-002"
+    },
+    "code": "OG-002"
+   },
+   {
+    "id": "og-003",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-003 Cordless Shears"
+    },
+    "image": "./assets/images/products/og-003.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:550W",
+      "No-load speed:3200r/min",
+      "Max cutting thickness:0.8mm",
+      "sheet metal1.2mm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-003"
+    },
+    "code": "OG-003"
+   },
+   {
+    "id": "og-004",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-004 Cordless Shears"
+    },
+    "image": "./assets/images/products/og-004.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:550W",
+      "No-load speed:3200r/min",
+      "Max cutting thickness:0.8mm",
+      "sheet metal1.2mm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-004"
+    },
+    "code": "OG-004"
+   },
+   {
+    "id": "og-005",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-005 Cordless Chainsaw"
+    },
+    "image": "./assets/images/products/og-005.png",
+    "specs": {
+     "en": [
+      "Motor model:4820",
+      "Operating temperature:0-40°",
+      "Chain speed:10m/s",
+      "Work efficiency: cuts 10cm live poplar; one 1500mAh 5-cell battery supports about 60 cuts",
+      "Battery voltage:20V",
+      "Motor power:600W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-005"
+    },
+    "code": "OG-005"
+   },
+   {
+    "id": "og-006",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-006 Cordless Chainsaw"
+    },
+    "image": "./assets/images/products/og-006.png",
+    "specs": {
+     "en": [
+      "Bare tool weight:1kg",
+      "Case weight:1.02kg",
+      "Weight with 2 batteries + charger:3.18kg",
+      "Weight with 2 batteries + charger (1500mAh Grade A, 5-cell): 3.26kg",
+      "Case dimensions:46*20*14CM"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-006"
+    },
+    "code": "OG-006"
+   },
+   {
+    "id": "og-007",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-007 Cordless Chainsaw"
+    },
+    "image": "./assets/images/products/og-007.png",
+    "specs": {
+     "en": [
+      "Saw size:10inch",
+      "Chain speed:5M/S",
+      "Guide bar type:sprocket type",
+      "Guide bar length:10\"",
+      "Motor type:brushless motor"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-007"
+    },
+    "code": "OG-007"
+   },
+   {
+    "id": "og-008",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-008 Cordless Chainsaw"
+    },
+    "image": "./assets/images/products/og-008.png",
+    "specs": {
+     "en": [
+      "Saw size:12inch",
+      "Guide bar length:300mm",
+      "Chain size:40",
+      "No-load speed:800-2500r/min",
+      "Rated voltage:21V"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-008"
+    },
+    "code": "OG-008"
+   },
+   {
+    "id": "og-009",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-009 Cordless Blower"
+    },
+    "image": "./assets/images/products/og-009.png",
+    "specs": {
+     "en": [
+      "Battery capacity:10000mAh",
+      "Power:65W",
+      "Max input power:5V2A",
+      "Charging power:10W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-009"
+    },
+    "code": "OG-009"
+   },
+   {
+    "id": "og-010",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-010 Cordless Blower"
+    },
+    "image": "./assets/images/products/og-010.png",
+    "specs": {
+     "en": [
+      "Battery voltage:21V",
+      "Power:brushed400W/brushless450W",
+      "Max air speed:34m/s",
+      "No-load speed:11000r/min"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-010"
+    },
+    "code": "OG-010"
+   },
+   {
+    "id": "og-011",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-011 Cordless Blower"
+    },
+    "image": "./assets/images/products/og-011.png",
+    "specs": {
+     "en": [
+      "Battery voltage:21V",
+      "Power:brushed400W/brushless450W",
+      "Max air speed:39m/s",
+      "No-load speed:25000r/min"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-011"
+    },
+    "code": "OG-011"
+   },
+   {
+    "id": "og-012",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-012 Cordless Blower"
+    },
+    "image": "./assets/images/products/og-012.png",
+    "specs": {
+     "en": [
+      "Battery voltage:21V",
+      "Power:brushed400W/brushless450W",
+      "Max air speed:34m/s",
+      "No-load speed:11000r/min"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-012"
+    },
+    "code": "OG-012"
+   },
+   {
+    "id": "og-013",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-013 Cordless Air Pump"
+    },
+    "image": "./assets/images/products/og-013.png",
+    "specs": {
+     "en": [
+      "Inflation rate:30-65L",
+      "Hose length:40cm",
+      "Max working pressure:130Psi/830Kpa",
+      "Rated voltage:21V",
+      "Motor type:brushed motor"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-013"
+    },
+    "code": "OG-013"
+   },
+   {
+    "id": "og-014",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-014 Cordless Air Pump"
+    },
+    "image": "./assets/images/products/og-014.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:200W",
+      "Max inflation pressure:160PSI",
+      "Air flow:22L/min"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-014"
+    },
+    "code": "OG-014"
+   },
+   {
+    "id": "og-015",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-015 Cordless Air Pump"
+    },
+    "image": "./assets/images/products/og-015.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:180W",
+      "Max inflation pressure:160PSI",
+      "Air flow:22L/min"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-015"
+    },
+    "code": "OG-015"
+   },
+   {
+    "id": "og-016",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-016 Cordless Vacuum (Blow/Suction)"
+    },
+    "image": "./assets/images/products/og-016.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:300W",
+      "No-load speed:28000r/min",
+      "Suction: 12kPa"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-016"
+    },
+    "code": "OG-016"
+   },
+   {
+    "id": "og-017",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-017 Cordless Hedge Trimmer"
+    },
+    "image": "./assets/images/products/og-017.png",
+    "specs": {
+     "en": [
+      "DC supply voltage:21V/36F",
+      "Cutting diameter: 130mm / 230mm",
+      "Type:lithium-ion battery",
+      "Rated voltage:100-240V AC，50-60Hz",
+      "Output voltage:DC21V",
+      "Charging current:0.8A",
+      "Current:1.5A",
+      "Hedge trimmer blade",
+      "- Max opening: 8mm",
+      "- Tooth spacing: 19mm",
+      "-Cutting length:230mm",
+      "- Grinding angle: 30°",
+      "Grass trimmer blade",
+      "- Tooth spacing: 16mm",
+      "-Cutting length:130mm",
+      "- Grinding angle: 35°"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-017"
+    },
+    "code": "OG-017"
+   },
+   {
+    "id": "og-018",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-018 Cordless Work Light"
+    },
+    "image": "./assets/images/products/og-018.png",
+    "specs": {
+     "en": [
+      "Voltage:21V",
+      "Rated power:20W",
+      "Brightness: 2000LM"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-018"
+    },
+    "code": "OG-018"
+   },
+   {
+    "id": "og-019",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-019 Cordless Work Light"
+    },
+    "image": "./assets/images/products/og-019.png",
+    "specs": {
+     "en": [
+      "Voltage:21V",
+      "Brightness:250/500LM，",
+      "switch control  / 2-level push-button control/",
+      "splash resistant",
+      "IP rating: IP55-IP65"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-019"
+    },
+    "code": "OG-019"
+   },
+   {
+    "id": "og-020",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-020 Cordless Work Light"
+    },
+    "image": "./assets/images/products/og-020.png",
+    "specs": {
+     "en": [
+      "Voltage:21V",
+      "Product size:4inch/5inch/7inch",
+      "Features:dual USB ports for phone charging"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-020"
+    },
+    "code": "OG-020"
+   },
+   {
+    "id": "og-021",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-021 Cordless Fan"
+    },
+    "image": "./assets/images/products/og-021.png",
+    "specs": {
+     "en": [
+      "Air flow rate:8.2m /min",
+      "Max air speed:2.0m/min",
+      "No-load speed:1500~2500r/min",
+      "Runtime: 10h",
+      "Rated voltage:21V",
+      "Size: 8 inch"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-021"
+    },
+    "code": "OG-021"
+   },
+   {
+    "id": "og-022",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-022 Cordless Fan"
+    },
+    "image": "./assets/images/products/og-022.png",
+    "specs": {
+     "en": [
+      "No-load speed:1500~2250r/min",
+      "Rated power:20W",
+      "Fan blade diameter:240mm",
+      "Runtime:low speed11.5h high speed3.6h",
+      "Rated voltage:21V",
+      "Size: 12 inch"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-022"
+    },
+    "code": "OG-022"
+   },
+   {
+    "id": "og-023",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-023 Cordless Pressure Washer"
+    },
+    "image": "./assets/images/products/og-023.png",
+    "specs": {
+     "en": [
+      "Rated flow:130L/h",
+      "Working pressure/time:",
+      "car wash mode24.5bar305pai 15min",
+      "Type:0°/15°/25°/40°",
+      "Suction height:>3.5M",
+      "Spray response time:15sec",
+      "Motor: 550 motor",
+      "Product power: 600W",
+      "Pump pressure:720Pa",
+      "Cable length:5m",
+      "Units per carton:5units",
+      "Packaging:plastic case"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-023"
+    },
+    "code": "OG-023"
+   },
+   {
+    "id": "og-024",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "OG-024 Cordless Lawn Mower"
+    },
+    "image": "./assets/images/products/og-024.png",
+    "specs": {
+     "en": [
+      "Motor: brushed",
+      "Voltage:21v",
+      "Cutting diameter6inchapprox.15cm",
+      "Extendable pole length120cm",
+      "Motor speed:18000/min"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "OG series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "OG-024"
+    },
+    "code": "OG-024"
+   },
+   {
+    "id": "og-025",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "O&G-025 Cordless Robot Mower"
+    },
+    "image": "./assets/images/products/og-025.png",
+    "specs": {
+     "en": [
+      "Model:V500 Robotic Lawn Mower",
+      "Power:800W",
+      "No-load speed(rpm):13600",
+      "Cutting height(cm):10",
+      "Cutting method:rotary blade",
+      "Working voltage: 21V",
+      "Battery capacity:6.4Ah",
+      "Drive type:self-propelled",
+      "Working time:2.5h",
+      "Control method:app control",
+      "Adjustable speed:1",
+      "Power type:battery"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "O&G series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "O&G-025"
+    },
+    "code": "O&G-025"
+   },
+   {
+    "id": "og-026",
+    "categoryId": "garden-landscaping",
+    "name": {
+     "en": "O&G-026 Mini Tiller"
+    },
+    "image": "./assets/images/products/og-026.png",
+    "specs": {
+     "en": [
+      "Travel speed:15km/h",
+      "Work efficiency:2-4(mu/hour)",
+      "Track size (L×W):95*25cm",
+      "Engine power (HP):80"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "O&G series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "O&G-026"
+    },
+    "code": "O&G-026"
+   },
+   {
+    "id": "ia-001",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-001 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-1.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-001"
+    },
+    "code": "I&A-001"
+   },
+   {
+    "id": "ia-002",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-002 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-2.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-002"
+    },
+    "code": "I&A-002"
+   },
+   {
+    "id": "ia-003",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-003 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-3.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-003"
+    },
+    "code": "I&A-003"
+   },
+   {
+    "id": "ia-004",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-004 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-4.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-004"
+    },
+    "code": "I&A-004"
+   },
+   {
+    "id": "ia-005",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-005 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-5.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-005"
+    },
+    "code": "I&A-005"
+   },
+   {
+    "id": "ia-006",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-006 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-6.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-006"
+    },
+    "code": "I&A-006"
+   },
+   {
+    "id": "ia-007",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-007 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-7.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-007"
+    },
+    "code": "I&A-007"
+   },
+   {
+    "id": "ia-008",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-008 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-8.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-008"
+    },
+    "code": "I&A-008"
+   },
+   {
+    "id": "ia-009",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-009 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-9.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-009"
+    },
+    "code": "I&A-009"
+   },
+   {
+    "id": "ia-010",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-010 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-10.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-010"
+    },
+    "code": "I&A-010"
+   },
+   {
+    "id": "ia-011",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-011 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-11.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-011"
+    },
+    "code": "I&A-011"
+   },
+   {
+    "id": "ia-012",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-012 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-12.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-012"
+    },
+    "code": "I&A-012"
+   },
+   {
+    "id": "ia-013",
+    "categoryId": "industrial-assembly",
+    "name": {
+     "en": "I&A-013 Bag Closer Sewing Machine"
+    },
+    "image": "./assets/images/products/fbj-13.png",
+    "specs": {
+     "en": [
+      "Package: Bare tool",
+      "Thread spec: 21/2×3 ply thread",
+      "Max sewing thickness: 0.2-6mm",
+      "Stitch length: 7-11mm",
+      "Max sewing speed: 2700stitches/min",
+      "Power supply: 21Vlithium battery",
+      "Motor power: 160Wbrushed motor/180Wbrushless motor",
+      "Runtime: 2-3 hours continuous sewing on full charge",
+      "Machine size: rubber-coated 23.3 ×17.2(with thread spool）×25.2 cm"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-013"
+    },
+    "code": "I&A-013"
+   },
+   {
+    "id": "ia-014",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-014 Cordless Impact Wrench"
+    },
+    "image": "./assets/images/products/bs-002.png",
+    "specs": {
+     "en": [
+      "Battery voltage: 20V",
+      "Max torque: 450N.m",
+      "No-load speed: 2600r/min",
+      "Motor power: 820W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-014"
+    },
+    "code": "I&A-014"
+   },
+   {
+    "id": "ia-015",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-015 Cordless Impact Wrench"
+    },
+    "image": "./assets/images/products/bs-003.png",
+    "specs": {
+     "en": [
+      "Battery voltage: 20V",
+      "Max torque: 450N.m",
+      "No-load speed: 2600r/min",
+      "Motor power: 820W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-015"
+    },
+    "code": "I&A-015"
+   },
+   {
+    "id": "ia-016",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-016 Cordless Impact Wrench"
+    },
+    "image": "./assets/images/products/bs-004.png",
+    "specs": {
+     "en": [
+      "Battery voltage: 20V",
+      "Max torque: 450N.m",
+      "No-load speed: 2600r/min",
+      "Motor power: 820W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-016"
+    },
+    "code": "I&A-016"
+   },
+   {
+    "id": "ia-017",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-017 Cordless Impact Wrench"
+    },
+    "image": "./assets/images/products/bs-005.png",
+    "specs": {
+     "en": [
+      "Battery voltage: 20V",
+      "Max torque: 450N.m",
+      "No-load speed: 2600r/min",
+      "Motor power: 820W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-017"
+    },
+    "code": "I&A-017"
+   },
+   {
+    "id": "ia-018",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-018 Cordless Impact Wrench"
+    },
+    "image": "./assets/images/products/bs-006.png",
+    "specs": {
+     "en": [
+      "Battery voltage: 20V",
+      "Max torque: 450N.m",
+      "No-load speed: 2600r/min",
+      "Motor power: 820W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-018"
+    },
+    "code": "I&A-018"
+   },
+   {
+    "id": "ia-019",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-019 Cordless Impact Wrench"
+    },
+    "image": "./assets/images/products/bs-007.png",
+    "specs": {
+     "en": [
+      "Battery voltage: 20V",
+      "Max torque: 450N.m",
+      "No-load speed: 2600r/min",
+      "Motor power: 820W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-019"
+    },
+    "code": "I&A-019"
+   },
+   {
+    "id": "ia-020",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-020 Cordless Impact Wrench"
+    },
+    "image": "./assets/images/products/bs-008.png",
+    "specs": {
+     "en": [
+      "Battery voltage: 20V",
+      "Max torque: 450N.m",
+      "No-load speed: 2600r/min",
+      "Motor power: 820W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-020"
+    },
+    "code": "I&A-020"
+   },
+   {
+    "id": "ia-021",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-021 Cordless Impact Wrench"
+    },
+    "image": "./assets/images/products/bs-009.png",
+    "specs": {
+     "en": [
+      "Battery voltage: 20V",
+      "Max torque: 450N.m",
+      "No-load speed: 2600r/min",
+      "Motor power: 820W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-021"
+    },
+    "code": "I&A-021"
+   },
+   {
+    "id": "ia-022",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-022 Cordless Impact Wrench"
+    },
+    "image": "./assets/images/products/bs-010.png",
+    "specs": {
+     "en": [
+      "Battery voltage: 20V",
+      "Max torque: 450N.m",
+      "No-load speed: 2600r/min",
+      "Motor power: 820W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-022"
+    },
+    "code": "I&A-022"
+   },
+   {
+    "id": "ia-023",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-023 Cordless Impact Wrench"
+    },
+    "image": "./assets/images/products/bs-011.png",
+    "specs": {
+     "en": [
+      "Battery voltage: 20V",
+      "Max torque: 450N.m",
+      "No-load speed: 2600r/min",
+      "Motor power: 820W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-023"
+    },
+    "code": "I&A-023"
+   },
+   {
+    "id": "ia-024",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-024 Cordless Nail Gun"
+    },
+    "image": "./assets/images/products/bs-012.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:650W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-024"
+    },
+    "code": "I&A-024"
+   },
+   {
+    "id": "ia-025",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-025 Cordless Nail Gun"
+    },
+    "image": "./assets/images/products/bs-013.png",
+    "specs": {
+     "en": [
+      "Battery voltage:20V",
+      "Motor power:450W"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-025"
+    },
+    "code": "I&A-025"
+   },
+   {
+    "id": "ia-026",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-026 Cordless Grease Gun"
+    },
+    "image": "./assets/images/products/bs-014.png",
+    "specs": {
+     "en": [
+      "Barrel capacity:600cc",
+      "Grease output per minute:110g-130g",
+      "Max pressure:10000PSI",
+      "Peak power:500W",
+      "Rated voltage:21V"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-026"
+    },
+    "code": "I&A-026"
+   },
+   {
+    "id": "ia-027",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-027 Cordless Rivet Gun"
+    },
+    "image": "./assets/images/products/bs-015.png",
+    "specs": {
+     "en": [
+      "Rivet size range:2.4mm-5.0mm",
+      "Compatible nozzles:3.2/4.0/4.8",
+      "Max stroke:20mm",
+      "Rated voltage:21V"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-027"
+    },
+    "code": "I&A-027"
+   },
+   {
+    "id": "ia-028",
+    "categoryId": "drilling-fastening",
+    "name": {
+     "en": "I&A-028 Cordless Mixer"
+    },
+    "image": "./assets/images/products/bs-016.png",
+    "specs": {
+     "en": [
+      "Voltage:21V",
+      "Motor type:brushless motor",
+      "Output power:0-800W",
+      "No-load speed:0-3200r/min",
+      "Max mixing head:0-10m",
+      "Compatible mixer models:l25-35#"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "I&A series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "I&A-028"
+    },
+    "code": "I&A-028"
+   },
+   {
+    "id": "hs-001",
+    "categoryId": "heating-spraying",
+    "name": {
+     "en": "H&S-001 Electric Fusion Welder"
+    },
+    "image": "./assets/images/products/hs-001.png",
+    "specs": {
+     "en": [
+      "Operating temperature:350-450℃adjustable",
+      "Rated voltage:21V",
+      "Rated power:280W",
+      "Nozzle size:20/25/32MM",
+      "Package size:37*24*10CM"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "H&S series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "H&S-001"
+    },
+    "code": "H&S-001"
+   },
+   {
+    "id": "hs-002",
+    "categoryId": "heating-spraying",
+    "name": {
+     "en": "H&S-002 Electric Fusion Welder"
+    },
+    "image": "./assets/images/products/hs-002.png",
+    "specs": {
+     "en": [
+      "Temperature:max280°",
+      "Preheat time:4min",
+      "Clamping size:20/25/32MM"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "H&S series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "H&S-002"
+    },
+    "code": "H&S-002"
+   },
+   {
+    "id": "hs-003",
+    "categoryId": "heating-spraying",
+    "name": {
+     "en": "H&S-003 Cordless Spray Gun"
+    },
+    "image": "./assets/images/products/hs-003.png",
+    "specs": {
+     "en": [
+      "Rated power:120W",
+      "Frequency:50/60Hz",
+      "Rated speed:30000r/min",
+      "Nozzle sizes:1.0/1.5/1.8/2.5",
+      "Container volume:800ml",
+      "Spray distance:200-250mm",
+      "Air flow:160L/min",
+      "Paint flow:100-200ml/min",
+      "Rated voltage:21V",
+      "Motor type:brushed motor"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "H&S series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "H&S-003"
+    },
+    "code": "H&S-003"
+   },
+   {
+    "id": "hs-004",
+    "categoryId": "heating-spraying",
+    "name": {
+     "en": "H&S-004 Cordless Heat Gun"
+    },
+    "image": "./assets/images/products/hs-004.png",
+    "specs": {
+     "en": [
+      "Air flow:100L/min/200L/min",
+      "Temperature:350℃/550℃",
+      "Rated power:300W",
+      "Rated voltage:21V"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "H&S series OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "H&S-004"
+    },
+    "code": "H&S-004"
+   },
+   {
+    "id": "me-001",
+    "categoryId": "measuring-tools",
+    "name": {
+     "en": "Me-001 Laser Level"
+    },
+    "image": "./assets/images/products/me-001.png",
+    "specs": {
+     "en": [
+      "Laser lines:360° ×4, 16 lines (4D)",
+      "Laser source:532nm green laser",
+      "Horizontal/vertical accuracy:±2mm/10m",
+      "Auto-leveling range:±3°",
+      "Waterproof rating: IP54",
+      "Working range:approx. diameter20m",
+      "Operating temperature:-5°C~50°C",
+      "Battery capacity:3600mAh",
+      "Battery runtime:4-5hours/pack",
+      "Laser diode: Sharp LD515"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Measuring tools OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Me-001"
+    },
+    "code": "Me-001"
+   },
+   {
+    "id": "me-002",
+    "categoryId": "measuring-tools",
+    "name": {
+     "en": "Me-002 Laser Level"
+    },
+    "image": "./assets/images/products/me-002.png",
+    "specs": {
+     "en": [
+      "Laser lines:360° ×4, 16 lines (4D)",
+      "Laser source:532nm green laser",
+      "Horizontal/vertical accuracy:±2mm/10m",
+      "Auto-leveling range:±3°",
+      "Waterproof rating: IP54",
+      "Working range:approx. diameter20m",
+      "Operating temperature:-5°C~50°C",
+      "Battery capacity:3600mAh",
+      "Battery runtime:4-5hours/pack",
+      "Laser diode: Sharp LD515"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Measuring tools OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Me-002"
+    },
+    "code": "Me-002"
+   },
+   {
+    "id": "me-003",
+    "categoryId": "measuring-tools",
+    "name": {
+     "en": "Me-003 Laser Level"
+    },
+    "image": "./assets/images/products/me-003.png",
+    "specs": {
+     "en": [
+      "Product spec:Green laser 2/3/5 lines",
+      "Measuring range:10m-30m",
+      "Power type:1.5V",
+      "Material:ABS/rubber-coated",
+      "Measuring accuracy:±0.5mm/m",
+      "Laser class:class2",
+      "Working distance:30m",
+      "Overall dimensions (L×W×H):5*8*5cm",
+      "Laser wavelength:515",
+      "Operating temperature:-10℃~45℃"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Measuring tools OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Me-003"
+    },
+    "code": "Me-003"
+   },
+   {
+    "id": "me-004",
+    "categoryId": "measuring-tools",
+    "name": {
+     "en": "Me-004 Laser Distance Meter"
+    },
+    "image": "./assets/images/products/me-004.png",
+    "specs": {
+     "en": [
+      "Model:B40",
+      "Measuring range:0.05-100m",
+      "Measuring accuracy:+/-1.5mm",
+      "Measuring units: m / inch / ft",
+      "Area and volume calculation: Supported",
+      "Pythagorean calculation: Supported",
+      "Continuous measurement: Supported",
+      "History storage: Supported",
+      "Battery type:2*AAA",
+      "Laser class: Class II",
+      "Operating temperature:0-40℃",
+      "Storage temperature:25-70℃",
+      "Weight:80g"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Measuring tools OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Me-004"
+    },
+    "code": "Me-004"
+   },
+   {
+    "id": "ac-001",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-001 DW 5-Cell Battery Pack"
+    },
+    "image": "./assets/images/products/ac-001.png",
+    "specs": {
+     "en": [
+      "5×1300mAh (1.3Ah)",
+      "Nominal energy:18 × 1.3 ＝23.4 Wh",
+      "Full-charge energy:21 × 1.3 ＝27.3 Wh",
+      "5×1500mAh (1.5Ah)",
+      "Nominal energy:18 × 1.5 ＝27 Wh",
+      "Full-charge energy:21 × 1.5 ＝31.5 Wh",
+      "5×2000mAh (2.0Ah)",
+      "Nominal energy:18 × 2 ＝36 Wh",
+      "Full-charge energy:21 × 2 ＝42 Wh",
+      "Note:Supports 5×1300/1500/1800mAh cells",
+      "Note:Compatible withDW Charger"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-001"
+    },
+    "code": "Ac-001"
+   },
+   {
+    "id": "ac-002",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-002 DW 10-Cell Battery Pack"
+    },
+    "image": "./assets/images/products/ac-002.png",
+    "specs": {
+     "en": [
+      "5×1300mAh (1.3Ah)2 parallel groups",
+      "Total capacity:1.3 × 2 ＝ 2.6Ah",
+      "Nominal energy:18 × 2.6 ＝46.8 Wh",
+      "Full-charge energy:21 × 2.6 ＝54.6 Wh",
+      "5×1500mAh (1.5Ah)2 parallel groups",
+      "Total capacity:1.5 × 2 ＝ 3.0Ah",
+      "Nominal energy:18 × 3.0 ＝54 Wh",
+      "Full-charge energy:21 × 3.0＝63 Wh",
+      "5×2000mAh (2.0Ah)2 parallel groups",
+      "Total capacity:2.0 × 2 ＝ 4.0Ah",
+      "Nominal energy:18 × 4.0 ＝72 Wh",
+      "Full-charge energy:21 × 4.0 ＝84 Wh",
+      "Note:Supports 10×1300/1500/1800mAh cells",
+      "Note:Compatible withDW Charger"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-002"
+    },
+    "code": "Ac-002"
+   },
+   {
+    "id": "ac-003",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-003 DW 15-Cell Battery Pack"
+    },
+    "image": "./assets/images/products/ac-003.png",
+    "specs": {
+     "en": [
+      "5×1300mAh (1.3Ah)3 parallel groups",
+      "Total capacity:1.3 × 3 ＝ 3.9Ah",
+      "Nominal energy:18 × 3.9 = 70.2 Wh",
+      "Full-charge energy:21 × 3.9 = 81.9 Wh",
+      "5×1500mAh (1.5Ah)3 parallel groups",
+      "Total capacity:1.5 × 3 ＝ 4.5Ah",
+      "Nominal energy:18 × 4.5 = 81 Wh",
+      "Full-charge energy:21 × 4.5 = 94.5 Wh",
+      "5×2000mAh (2.0Ah)3 parallel groups",
+      "Total capacity:2 × 3 ＝ 6.0Ah",
+      "Nominal energy:18 × 6.0 = 108 Wh",
+      "Full-charge energy:21 × 6.0 = 126 Wh",
+      "Note:Supports 15×1300/1500/1800mAh cells",
+      "Note:Compatible withDW Charger"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-003"
+    },
+    "code": "Ac-003"
+   },
+   {
+    "id": "ac-004",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-004 DW Charger"
+    },
+    "image": "./assets/images/products/ac-004.png",
+    "specs": {
+     "en": [
+      "Input power:approx.120W",
+      "Standard charging current: 2A",
+      "Output power:42W",
+      "Plug: US/EU/UK/AU",
+      "Note:Compatible with original"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-004"
+    },
+    "code": "Ac-004"
+   },
+   {
+    "id": "ac-005",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-005 MTbattery"
+    },
+    "image": "./assets/images/products/ac-005.png",
+    "specs": {
+     "en": [
+      "5×1300mAh (1.3Ah)2 parallel groups",
+      "Total capacity:1.3 × 2 ＝ 2.6Ah",
+      "Nominal energy:18 × 2.6 ＝46.8 Wh",
+      "Full-charge energy:21 × 2.6 ＝54.6 Wh",
+      "5×1500mAh (1.5Ah)2 parallel groups",
+      "Total capacity:1.5 × 2 ＝ 3.0Ah",
+      "Nominal energy:18 × 3.0 ＝54 Wh",
+      "Full-charge energy:21 × 3.0＝63 Wh",
+      "5×2000mAh (2.0Ah)2 parallel groups",
+      "Total capacity:2.0 × 2 ＝ 4.0Ah",
+      "Nominal energy:18 × 4.0 ＝72 Wh",
+      "Full-charge energy:21 × 4.0 ＝84 Wh",
+      "Note:Compatible withMT Charger"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-005"
+    },
+    "code": "Ac-005"
+   },
+   {
+    "id": "ac-006",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-006 MT Charger"
+    },
+    "image": "./assets/images/products/ac-006.png",
+    "specs": {
+     "en": [
+      "Charging power:31.5W",
+      "Rated output voltage: DC 21V",
+      "Standard charging current: 1.5A",
+      "Plug: US/EU/UK/AU",
+      "Note:Compatible with MT battery"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-006"
+    },
+    "code": "Ac-006"
+   },
+   {
+    "id": "ac-007",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-007 MT Bag Closer Battery"
+    },
+    "image": "./assets/images/products/ac-007.png",
+    "specs": {
+     "en": [
+      "5×1300mAh (1.3Ah)2 parallel groups",
+      "Total capacity:1.3 × 2 ＝ 2.6Ah",
+      "Nominal energy:18 × 2.6 ＝46.8 Wh",
+      "Full-charge energy:21 × 2.6 ＝54.6 Wh",
+      "5×1500mAh (1.5Ah)2 parallel groups",
+      "Total capacity:1.5 × 2 ＝ 3.0Ah",
+      "Nominal energy:18 × 3.0 ＝54 Wh",
+      "Full-charge energy:21 × 3.0＝63 Wh",
+      "5×2000mAh (2.0Ah)2 parallel groups",
+      "Total capacity:2.0 × 2 ＝ 4.0Ah",
+      "Nominal energy:18 × 4.0 ＝72 Wh",
+      "Full-charge energy:21 × 4.0 ＝84 Wh",
+      "Note:Supports 10×1300/1500/2000mAh cells"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-007"
+    },
+    "code": "Ac-007"
+   },
+   {
+    "id": "ac-008",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-008 MT Wrench Line Charger"
+    },
+    "image": "./assets/images/products/ac-008.png",
+    "specs": {
+     "en": [
+      "Rated power:42W",
+      "Output voltage:DC 21V",
+      "Output current:2A",
+      "Plug: US/EU/UK/AU",
+      "Note:Compatible withBag Closer Battery"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-008"
+    },
+    "code": "Ac-008"
+   },
+   {
+    "id": "ac-009",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-009 MT Decoded Battery"
+    },
+    "image": "./assets/images/products/ac-009.png",
+    "specs": {
+     "en": [
+      "5×1300mAh (1.3Ah)2 parallel groups",
+      "Total capacity:1.3 × 2 ＝ 2.6Ah",
+      "Nominal energy:18 × 2.6 ＝46.8 Wh",
+      "Full-charge energy:21 × 2.6 ＝54.6 Wh",
+      "5×1500mAh (1.5Ah)2 parallel groups",
+      "Total capacity:1.5 × 2 ＝ 3.0Ah",
+      "Nominal energy:18 × 3.0 ＝54 Wh",
+      "Full-charge energy:21 × 3.0＝63 Wh",
+      "5×2000mAh (2.0Ah)2 parallel groups",
+      "Total capacity:2.0 × 2 ＝ 4.0Ah",
+      "Nominal energy:18 × 4.0 ＝72 Wh",
+      "Full-charge energy:21 × 4.0 ＝84 Wh",
+      "Note:Supports 10×1300/1500/2000mAh cells",
+      "Note: Works with MT decoded charger"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-009"
+    },
+    "code": "Ac-009"
+   },
+   {
+    "id": "ac-010",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-010 MT Decoded Desktop Charger"
+    },
+    "image": "./assets/images/products/ac-010.png",
+    "specs": {
+     "en": [
+      "Input power:approx.100W",
+      "Charge voltage:21V",
+      "Charging current:2A",
+      "Max power:42W",
+      "Plug: US/EU/UK/AU",
+      "Note:Compatible withDecoded Battery"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-010"
+    },
+    "code": "Ac-010"
+   },
+   {
+    "id": "ac-011",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-011 MWQ battery"
+    },
+    "image": "./assets/images/products/ac-011.png",
+    "specs": {
+     "en": [
+      "5×1300mAh (1.3Ah)2 parallel groups",
+      "Total capacity:1.3 × 2 ＝ 2.6Ah",
+      "Nominal energy:18 × 2.6 ＝46.8 Wh",
+      "Full-charge energy:21 × 2.6 ＝54.6 Wh",
+      "5×1500mAh (1.5Ah)2 parallel groups",
+      "Total capacity:1.5 × 2 ＝ 3.0Ah",
+      "Nominal energy:18 × 3.0 ＝54 Wh",
+      "Full-charge energy:21 × 3.0＝63 Wh",
+      "5×2000mAh (2.0Ah)2 parallel groups",
+      "Total capacity:2.0 × 2 ＝ 4.0Ah",
+      "Nominal energy:18 × 4.0 ＝72 Wh",
+      "Full-charge energy:21 × 4.0 ＝84 Wh",
+      "Note:Supports 10×1300/1500/2000mAh cells only"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-011"
+    },
+    "code": "Ac-011"
+   },
+   {
+    "id": "ac-012",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-012 MWQ Charger"
+    },
+    "image": "./assets/images/products/ac-012.png",
+    "specs": {
+     "en": [
+      "Input power:approx.100W",
+      "Charge voltage:21V",
+      "Charging current:2A",
+      "Max power:42W",
+      "Compatible with: MWQ 10-cell battery pack only"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-012"
+    },
+    "code": "Ac-012"
+   },
+   {
+    "id": "ac-013",
+    "categoryId": "accessories",
+    "name": {
+     "en": "Ac-013 MWQ Dual-Purpose Charger"
+    },
+    "image": "./assets/images/products/ac-013.png",
+    "specs": {
+     "en": [
+      "Input power:approx.100W",
+      "Charge voltage:21V",
+      "Charging current:2A",
+      "Max power:42W",
+      "Compatible with: MWQ M12 series batteries and MWQ 10-cell battery pack"
+     ]
+    },
+    "materials": {
+     "en": "Bare tool"
+    },
+    "highlights": {
+     "en": "Accessories OEM/ODM supply for global B2B buyers."
+    },
+    "model": {
+     "en": "Ac-013"
+    },
+    "code": "Ac-013"
+   }
+  ],
+  "contact": {
+   "inquiry": {
+    "title": {
+     "en": "Get a Quote",
+     "ar": "اطلب عرض سعر"
+    },
+    "promise": {
+     "en": "We respond within 12 hours.",
+     "ar": "سنرد خلال 12 ساعة."
+    }
+   }
+  },
+  "pageBanners": {
+   "products": {
+    "image": "./assets/images/banner-products-oem.png?v=167",
+    "overlay": false,
+    "layout": "clean",
+    "title": {
+     "en": "OEM / ODM Service"
+    },
+    "subtitle": {
+     "en": "From your idea to quality products."
+    }
+   },
+   "about": {
+    "image": "./assets/images/banner-about.png",
+    "title": {
+     "en": "Factory Strength You Can Audit"
+    },
+    "subtitle": {
+     "en": "Production, QC, certifications, and OEM/ODM capability from Nantong, China."
+    }
+   },
+   "contact": {
+    "image": "./assets/images/banner-contact.png",
+    "title": {
+     "en": "Get a Quote Within 12 Hours"
+    },
+    "subtitle": {
+     "en": "WhatsApp, email, and OEM/ODM inquiry support for global buyers."
+    }
+   }
+  },
+  "exportMarkets": [
+   {
+    "code": "us",
+    "name": "USA"
+   },
+   {
+    "code": "gb",
+    "name": "United Kingdom"
+   },
+   {
+    "code": "de",
+    "name": "Germany"
+   },
+   {
+    "code": "fr",
+    "name": "France"
+   },
+   {
+    "code": "it",
+    "name": "Italy"
+   },
+   {
+    "code": "es",
+    "name": "Spain"
+   },
+   {
+    "code": "ae",
+    "name": "UAE"
+   },
+   {
+    "code": "sa",
+    "name": "Saudi Arabia"
+   },
+   {
+    "code": "nl",
+    "name": "Netherlands"
+   },
+   {
+    "code": "au",
+    "name": "Australia"
+   }
+  ]
+ }
+}
